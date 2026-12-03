@@ -1,0 +1,5 @@
+{
+  "name": "SurgiLog",
+  "description": "A surgical case cataloging and presentation generation tool for surgeons.",
+  "requestFramePermissions": []
+}
